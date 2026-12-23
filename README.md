@@ -18,6 +18,11 @@ browser by the vendored `assets/qrcode.js` (MIT, Kazuhiko Arase). The WhatsApp t
 PIN-locked: `card/wa.enc.json` holds AES-GCM ciphertext; the 8-digit PIN derives the key (PBKDF2-SHA256, 600k iterations) on the device, and the unlocked link is remembered in a first-party cookie until Lock is tapped. No plaintext number is in this repo.
 To change the number or PIN, regenerate `vault.enc.json` with the same format.
 
+## Motorcycle guide (`/motos/`)
+
+Served by the separate `entry-level-motos` Vercel project through the rewrites in `vercel.json`.
+Deploy that project to update the guide; no change is needed here.
+
 ## Contact form
 
 Posts to FormSubmit (`formsubmit.co/ajax/...`) and falls back to a mailto link if the relay fails.

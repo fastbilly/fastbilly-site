@@ -1,5 +1,20 @@
 {
+  "rewrites": [
+    {
+      "source": "/motos/",
+      "destination": "https://entry-level-motos.vercel.app/"
+    },
+    {
+      "source": "/motos/:path*",
+      "destination": "https://entry-level-motos.vercel.app/:path*"
+    }
+  ],
   "redirects": [
+    {
+      "source": "/motos",
+      "destination": "/motos/",
+      "permanent": false
+    },
     {
       "source": "/ouroboros",
       "destination": "/ouroboros/",
