@@ -68,19 +68,6 @@
     {
       "source": "/ouroboros/(.*)",
       "headers": [
-    {
-      "source": "/job-agent/(.*)",
-      "headers": [
-        {
-          "key": "X-Robots-Tag",
-          "value": "noindex"
-        },
-        {
-          "key": "Cache-Control",
-          "value": "no-cache"
-        }
-      ]
-    },
         {
           "key": "X-Robots-Tag",
           "value": "noindex, nofollow, noarchive"
@@ -102,19 +89,6 @@
     {
       "source": "/card/(.*)",
       "headers": [
-    {
-      "source": "/job-agent/(.*)",
-      "headers": [
-        {
-          "key": "X-Robots-Tag",
-          "value": "noindex"
-        },
-        {
-          "key": "Cache-Control",
-          "value": "no-cache"
-        }
-      ]
-    },
         {
           "key": "X-Robots-Tag",
           "value": "noindex"
@@ -132,19 +106,6 @@
     {
       "source": "/api/(.*)",
       "headers": [
-    {
-      "source": "/job-agent/(.*)",
-      "headers": [
-        {
-          "key": "X-Robots-Tag",
-          "value": "noindex"
-        },
-        {
-          "key": "Cache-Control",
-          "value": "no-cache"
-        }
-      ]
-    },
         {
           "key": "X-Robots-Tag",
           "value": "noindex, nofollow, noarchive"
