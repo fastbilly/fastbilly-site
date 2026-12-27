@@ -1,0 +1,62 @@
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.ja-hero { padding: 72px 0 64px; }
+.ja-title { font-family: var(--font-serif); font-weight: 400; color: var(--text); font-size: clamp(40px, 6vw, 76px); line-height: 1; letter-spacing: -0.02em; margin: 0 0 28px; max-width: 900px; text-wrap: balance; }
+.ja-title em { color: var(--text); }
+.ja-big { display: block; color: var(--accent); font-size: clamp(120px, 23vw, 280px); line-height: .82; letter-spacing: -0.045em; margin: 0 0 20px -0.03em; font-variant-numeric: lining-nums; }
+.ja-hero .hero-sub { max-width: 640px; }
+.ja-updated { font-size: 13px; color: var(--accent-2); margin: 0 0 44px; }
+.ja-stats { display: grid; grid-template-columns: repeat(4, 1fr); margin: 0; border-top: 1px solid var(--line-strong); }
+.ja-stats > div { display: flex; flex-direction: column-reverse; justify-content: flex-end; padding: 20px 20px 0 0; }
+.ja-stats dd { margin: 0; font-family: var(--font-serif); font-size: 46px; line-height: 1.1; color: var(--text); }
+.ja-stats dt { font-size: 14.5px; line-height: 1.4; color: var(--text-muted); max-width: 200px; }
+
+.ja-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 32px; }
+.ja-tabs button { font: 600 14.5px var(--font-sans); color: var(--text); background: transparent; border: 1px solid var(--line-strong); border-radius: 999px; padding: 0 18px; min-height: 44px; cursor: pointer; }
+.ja-tabs button:hover { border-color: var(--accent-2); }
+.ja-tabs button[aria-pressed="true"] { background: var(--accent); color: var(--on-accent); border-color: var(--accent); }
+.ja-field { position: relative; transition: height .5s ease; min-height: 240px; }
+.ja-dot { position: absolute; left: 0; top: 0; border-radius: 50%; background: var(--accent); transition: transform .7s cubic-bezier(.3,.8,.3,1); }
+.ja-dot.new { background: var(--accent-2); }
+.ja-label { position: absolute; left: 0; display: flex; align-items: baseline; gap: 10px; color: var(--text); font-size: 15.5px; line-height: 24px; font-weight: 600; }
+.ja-label b { font-family: var(--font-serif); font-weight: 400; font-size: 30px; min-width: 42px; }
+
+.ja-two { display: grid; grid-template-columns: 1.35fr 1fr; gap: 56px; margin-top: 64px; }
+.ja-two h3, .ja-three h3 { color: var(--text); font-size: 18px; margin: 0 0 18px; }
+.ja-panel { margin: 0; border-top: 1px solid var(--line-strong); padding-top: 24px; min-width: 0; }
+.ja-days { display: flex; align-items: flex-end; gap: 10px; height: 220px; }
+.ja-day { flex: 1 1 0; min-width: 0; max-width: 110px; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; text-align: center; font-size: 13px; color: var(--text-muted); }
+.ja-day b { color: var(--text); font-size: 15px; }
+.ja-day i { display: block; background: var(--accent); border-radius: 4px 4px 0 0; margin: 4px 0 8px; min-height: 2px; }
+.ja-day.zero i { background: var(--line-strong); }
+.ja-day.last i { background: var(--accent-2); }
+.ja-day span { white-space: nowrap; }
+.ja-replies { list-style: none; margin: 0 0 18px; padding: 0; }
+.ja-replies li { display: grid; grid-template-columns: 72px 1fr; align-items: baseline; }
+.ja-replies strong { font-family: var(--font-serif); font-weight: 400; font-size: 38px; line-height: 1.25; color: var(--text); }
+.ja-note { font-size: 15px; color: var(--text-muted); margin: 0; }
+
+.ja-steps { list-style: none; counter-reset: s; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px 36px; }
+.ja-steps li { counter-increment: s; border-top: 2px solid var(--accent); padding-top: 14px; }
+.ja-steps li::before { content: counter(s); font-family: var(--font-mono); font-size: 14px; color: var(--accent); }
+.ja-steps h3 { font-family: var(--font-serif); font-weight: 400; font-size: 28px; line-height: 1.15; color: var(--text); margin: 4px 0 8px; }
+.ja-steps p { margin: 0; font-size: 15.5px; }
+.ja-params { grid-template-columns: 1fr 1fr; margin-top: 80px; }
+.ja-dl { margin: 0; }
+.ja-dl > div { display: grid; grid-template-columns: 92px 1fr; gap: 12px; padding: 12px 0; border-top: 1px solid var(--line); font-size: 15.5px; }
+.ja-dl dt { color: var(--accent-2); font-weight: 600; }
+.ja-dl dd { margin: 0; }
+.ja-three { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; }
+.ja-foot { margin: 28px 0 0; font-size: 14.5px; color: var(--text-muted); max-width: 680px; }
+.ja-foot a { text-decoration: underline; text-underline-offset: 3px; }
+
+@media (max-width: 860px) {
+  .ja-two, .ja-three { grid-template-columns: 1fr; gap: 40px; }
+  .ja-steps { grid-template-columns: 1fr 1fr; }
+  .ja-stats { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 560px) {
+  .ja-hero { padding: 40px 0 48px; }
+  .ja-steps { grid-template-columns: 1fr; gap: 28px; }
+  .ja-stats dd { font-size: 38px; }
+  .ja-tabs button { padding: 0 14px; }
+}

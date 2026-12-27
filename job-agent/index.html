@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>An AI agent runs a job search · FastBilly</title>
+  <meta name="description" content="A running tally of what an AI teammate does on a senior job search: what it reads, what it writes, what it sends and where a person steps in." />
+  <meta name="robots" content="noindex" />
+  <meta name="theme-color" content="#211E24" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 32'><path d='M2 28 L9 10 L14 22 L20 6 L26 22 L31 10 L38 28 Z' fill='none' stroke='%23FF6BD8' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'/></svg>" />
+  <meta property="og:site_name" content="FastBilly" />
+  <meta property="og:title" content="An AI agent runs a job search" />
+  <meta property="og:description" content="A running tally of what an AI teammate reads, writes and sends on a senior job search." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://fastbilly.com/job-agent/" />
+  <meta property="og:image" content="https://fastbilly.com/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+  <link rel="stylesheet" href="./job-agent.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a href="/" class="brand" aria-label="FastBilly home">
+        <svg class="brand-mark" viewBox="0 0 40 32" aria-hidden="true"><path d="M2 28 L9 10 L14 22 L20 6 L26 22 L31 10 L38 28 Z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/></svg>
+        <span>FastBilly</span>
+      </a>
+      <nav class="header-right" aria-label="Primary">
+        <a href="#work" class="nav-link">The work</a>
+        <a href="#method" class="nav-link">Method</a>
+        <a href="#checks" class="nav-link">Checks</a>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle light and dark theme">
+          <span class="theme-dot" aria-hidden="true"></span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="ja-hero">
+      <div class="wrap">
+        <h1 class="ja-title"><span class="ja-big" data-n="total">–</span> job applications, sent by an <em>AI teammate.</em></h1>
+        <p class="hero-sub">One person looking for a senior role handed the legwork to an AI agent. It finds openings, tailors one-page résumés, fills in the forms and watches the inbox. This page counts the work.</p>
+        <p class="ja-updated mono" id="updated" role="status">Loading the latest numbers…</p>
+        <dl class="ja-stats">
+          <div><dt>Postings read in the largest sweep</dt><dd data-n="scanned">–</dd></div>
+          <div><dt>Titles that passed that sweep's filter</dt><dd data-n="matched">–</dd></div>
+          <div><dt>Tailored résumés saved</dt><dd data-n="resumes">–</dd></div>
+          <div><dt>Applications on the busiest day</dt><dd data-n="peak">–</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="work">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="section-title">Every dot is one application</h2>
+          <p class="section-lede">Regroup them to see where the effort went. Teal dots are the most recent day.</p>
+        </div>
+        <div class="ja-tabs" role="group" aria-label="Group applications by">
+          <button type="button" data-dim="role" aria-pressed="true">Type of work</button>
+          <button type="button" data-dim="level" aria-pressed="false">Seniority</button>
+          <button type="button" data-dim="place" aria-pressed="false">Location</button>
+          <button type="button" data-dim="channel" aria-pressed="false">Where it applied</button>
+        </div>
+        <div class="ja-field" id="field"></div>
+        <p class="visually-hidden" id="fieldText" aria-live="polite"></p>
+
+        <div class="ja-two">
+          <figure class="ja-panel">
+            <figcaption><h3>Applications per working day</h3></figcaption>
+            <div class="ja-days" id="days"></div>
+          </figure>
+          <div class="ja-panel">
+            <h3>What came back so far</h3>
+            <ul class="ja-replies">
+              <li><strong data-n="invites">–</strong><span>first-call invite</span></li>
+              <li><strong data-n="passes">–</strong><span>passed on the candidate</span></li>
+              <li><strong data-n="waiting">–</strong><span>no decision yet</span></li>
+            </ul>
+            <p class="ja-note">Most of these went out in a holiday week. Volume is easy to count. Interviews are the number that matters, and it is too early to judge that one.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="method">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="section-title">How one application gets made</h2>
+          <p class="section-lede">The same six steps run every weekday morning, and in bigger batches on request.</p>
+        </div>
+        <ol class="ja-steps">
+          <li><h3>Read the boards</h3><p>Scripts pull live postings straight from public company job boards. Network searches cover companies that aren't on them.</p></li>
+          <li><h3>Filter</h3><p>Title, function, location and pay rules cut thousands of postings to a few hundred. Companies on a do-not-contact list drop out.</p></li>
+          <li><h3>Match the evidence</h3><p>The agent compares each posting with a file of verified career facts and picks the proof that fits.</p></li>
+          <li><h3>Write the résumé</h3><p>One posting, one page. Plain layout and the posting's own vocabulary, so screening software can read it.</p></li>
+          <li><h3>Fill in the form</h3><p>The agent works a real browser: uploads, screening questions, and the confirmation code that lands in email.</p></li>
+          <li><h3>Log and watch</h3><p>Every submission goes in a tracker. Replies get sorted into invites, passes and things that need a person.</p></li>
+        </ol>
+
+        <div class="ja-two ja-params">
+          <div>
+            <h3>What it searches for</h3>
+            <dl class="ja-dl">
+              <div><dt>Level</dt><dd>Senior lead through C-level</dd></div>
+              <div><dt>Work</dt><dd>Growth, marketing, partnerships, ecommerce, retention, pricing and general management</dd></div>
+              <div><dt>Place</dt><dd>One home city, one second metro, or remote</dd></div>
+              <div><dt>Pay</dt><dd>A fixed floor, checked when the posting shows a range</dd></div>
+              <div><dt>Skip</dt><dd>Named companies, duplicates and roles outside the field</dd></div>
+              <div><dt>Fit</dt><dd>Broad on purpose. A partial match still gets sent.</dd></div>
+            </dl>
+          </div>
+          <div>
+            <h3>What it works with</h3>
+            <dl class="ja-dl">
+              <div><dt>Agents</dt><dd>One lead agent, plus three working in parallel on the biggest day</dd></div>
+              <div><dt>Boards</dt><dd>Greenhouse, Ashby, Lever, Rippling, Workable and LinkedIn</dd></div>
+              <div><dt>Code</dt><dd>Python for sweeps, filters and one-page PDFs; JavaScript for forms</dd></div>
+              <div><dt>Browser</dt><dd>An automated session for forms that need clicking</dd></div>
+              <div><dt>Inbox</dt><dd>Confirmation codes, receipts and replies</dd></div>
+              <div><dt>Schedule</dt><dd>A weekday morning run, with a pipeline review on Mondays</dd></div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="checks">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="section-title">Where a person still decides</h2>
+        </div>
+        <div class="ja-three">
+          <div><h3>Rules it follows</h3><ul class="mini-list"><li>Invent nothing. No made-up jobs, numbers or skills.</li><li>Check the log and inbox before applying, so nobody hears twice.</li><li>Send no personal messages until a person approves the recipient and the words.</li></ul></div>
+          <div><h3>What it hands back</h3><ul class="mini-list"><li>Account sign-ins and video introductions.</li><li>Forms that ask applicants not to use AI.</li><li>Facts it doesn't have on file.</li><li>The interviews.</li></ul></div>
+          <div><h3>What went wrong</h3><ul class="mini-list"><li>Thirteen applications went out with a résumé written for a different company. The script now checks the attached file before it submits.</li><li>One site capped daily applications, so the work moved to company boards.</li></ul></div>
+        </div>
+        <p class="ja-foot">Counts come from the agent's submission log. Employers, job links and the candidate's details are left out. <a href="/#contact">Ask how it was built</a>.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="brand small">
+        <svg class="brand-mark sm" viewBox="0 0 40 32" aria-hidden="true"><path d="M2 28 L9 10 L14 22 L20 6 L26 22 L31 10 L38 28 Z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/></svg>
+        <span>FastBilly</span>
+      </div>
+      <div class="mono-dim mono footer-meta">© <span id="year"></span> Bill Hudak · a company of one · built with Perplexity Computer</div>
+    </div>
+  </footer>
+
+  <script src="/app.js"></script>
+  <script src="./job-agent.js"></script>
+</body>
+</html>

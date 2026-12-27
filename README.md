@@ -23,6 +23,11 @@ To change the number or PIN, regenerate `vault.enc.json` with the same format.
 Served by the separate `entry-level-motos` Vercel project through the rewrites in `vercel.json`.
 Deploy that project to update the guide; no change is needed here.
 
+## AI job-search demo (`/job-agent/`)
+
+Anonymous running tally of what an AI teammate does on a job search. `data.json` holds aggregate
+counts only and is regenerated from a private log. Unlisted and `noindex`.
+
 ## Contact form
 
 Posts to FormSubmit (`formsubmit.co/ajax/...`) and falls back to a mailto link if the relay fails.
