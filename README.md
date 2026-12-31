@@ -23,6 +23,11 @@ To change the number or PIN, regenerate `vault.enc.json` with the same format.
 Served by the separate `entry-level-motos` Vercel project through the rewrites in `vercel.json`.
 Deploy that project to update the guide; no change is needed here.
 
+## GSX-8TT quick start (`/gsx-8tt/`)
+
+Served by the separate `gsx-8tt-guide` Vercel project through the rewrites in `vercel.json`.
+Unlisted and `noindex`.
+
 ## AI job-search demo (`/job-agent/`)
 
 Anonymous running tally of what an AI teammate does on a job search. `data.json` holds aggregate

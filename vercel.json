@@ -7,6 +7,14 @@
     {
       "source": "/motos/:path*",
       "destination": "https://entry-level-motos.vercel.app/:path*"
+    },
+    {
+      "source": "/gsx-8tt/",
+      "destination": "https://gsx-8tt-guide.vercel.app/"
+    },
+    {
+      "source": "/gsx-8tt/:path*",
+      "destination": "https://gsx-8tt-guide.vercel.app/:path*"
     }
   ],
   "redirects": [
@@ -18,6 +26,11 @@
     {
       "source": "/motos",
       "destination": "/motos/",
+      "permanent": false
+    },
+    {
+      "source": "/gsx-8tt",
+      "destination": "/gsx-8tt/",
       "permanent": false
     },
     {
