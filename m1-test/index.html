@@ -1,29 +1,42 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="robots" content="noindex">
-<meta name="theme-color" content="#111214">
-<title>California M1 motorcycle test: study guide and practice</title>
+<title>California M1 motorcycle test practice · FastBilly</title>
 <meta name="description" content="Short study guide, flashcards and 25-question practice tests for the California motorcycle knowledge test. Unofficial.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23111214'/%3E%3Ctext x='16' y='22' font-family='Arial' font-weight='900' font-size='15' fill='%23f6b912' text-anchor='middle'%3EM1%3C/text%3E%3C/svg%3E">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#211E24">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 32'><path d='M2 28 L9 10 L14 22 L20 6 L26 22 L31 10 L38 28 Z' fill='none' stroke='%23FF6BD8' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'/></svg>">
+<meta property="og:site_name" content="FastBilly">
+<meta property="og:title" content="California M1 motorcycle test practice">
+<meta property="og:description" content="Free study guide, flashcards and practice tests. No login. Your progress saves on your device.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://fastbilly.com/m1-test/">
+<meta property="og:image" content="https://fastbilly.com/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
-<header>
-  <div class="wrap">
-    <h1>California M1 motorcycle test</h1>
-    <p id="stats" aria-live="polite"></p>
-    <div class="bar" aria-hidden="true"><i id="bar"></i></div>
+<body class="m1">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="/" class="brand" aria-label="FastBilly home"><svg class="brand-mark" viewBox="0 0 40 32" aria-hidden="true"><path d="M2 28 L9 10 L14 22 L20 6 L26 22 L31 10 L38 28 Z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/></svg><span>FastBilly</span></a>
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle light and dark theme"><span class="theme-dot" aria-hidden="true"></span></button>
   </div>
 </header>
-<nav aria-label="Sections"><div class="wrap tabs">
+<div class="wrap m1-hero">
+  <h1>California M1 <em>motorcycle test</em></h1>
+  <p id="stats" aria-live="polite"></p>
+  <div class="bar" aria-hidden="true"><i id="bar"></i></div>
+</div>
+<nav class="m1-nav" aria-label="Sections"><div class="wrap tabs">
   <a href="#study">Study</a><a href="#cards">Flashcards</a><a href="#test">Practice test</a><a href="#day">Test day</a>
 </div></nav>
-<main class="wrap">
+<main class="wrap" id="main">
 <section id="study">
   <h2>The short version</h2>
   <p>Read this once, go through the flashcards, then take practice tests until you score 23 or better a few times in a row.</p>
@@ -102,11 +115,18 @@
     <li><a href="https://www.dmv.ca.gov/portal/file/motorcycle-driver-handbook-pdf/">Motorcycle Handbook (PDF)</a></li>
     <li><a href="https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/">California Driver’s Handbook</a></li>
   </ul>
-  <h3>About these questions</h3>
-  <p>This is an unofficial guide. DMV does not publish its full question list, so these are original practice questions written from the two handbooks. The wording on your test will differ.</p>
+  <h3>About this guide</h3>
+  <p>Made by <a href="/">Bill Hudak at FastBilly</a> while studying for his own M1. It is unofficial and not connected to DMV. DMV does not publish its full question list, so these are original practice questions written from the two handbooks. The wording on your test will differ.</p>
   <p><button class="plain" id="reset">Clear my progress</button></p>
 </section>
 </main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <a href="/" class="brand small"><svg class="brand-mark sm" viewBox="0 0 40 32" aria-hidden="true"><path d="M2 28 L9 10 L14 22 L20 6 L26 22 L31 10 L38 28 Z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/></svg><span>FastBilly</span></a>
+    <div class="mono-dim mono footer-meta">© <span id="year"></span> Bill Hudak · a company of one · built with Perplexity Computer</div>
+  </div>
+</footer>
+<script src="/app.js"></script>
 <script src="questions.js"></script>
 <script src="app.js"></script>
 </body>

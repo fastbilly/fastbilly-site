@@ -96,7 +96,7 @@
       if (!t.live) t.i++;
       save(); test(); const f = $('next') || $('tq'); if (f) f.focus({ preventScroll: !!t.live });
     });
-    if ($('next')) $('next').onclick = () => { t.i++; save(); test(); scrollTo(0, 0); if ($('tq')) $('tq').focus({ preventScroll: true }); };
+    if ($('next')) $('next').onclick = () => { t.i++; save(); test(); scrollTo({ top: 0, behavior: 'instant' }); if ($('tq')) $('tq').focus({ preventScroll: true }); };
     if ($('quit')) $('quit').onclick = () => { S.test = null; save(); test(); };
   }
   function done() {
@@ -105,20 +105,21 @@
     $('testbox').innerHTML = `<p class="score">${r} of ${n}</p><p>${pass ? 'That is a passing score.' : `You need ${Math.ceil(n * .8)} to pass.`}</p>
       <div class="stack"><button id="new">New test</button>${miss.length ? '<button class="plain" id="gomiss">Retry missed questions</button>' : ''}</div>` +
       (miss.length ? '<h3>What you missed</h3>' + miss.map(x => { const q = byId.get(x.id); return `<div class="fact"><p>${esc(q.q)}</p><p>You chose: ${esc(opt(q, x.p))}</p><p class="a">${esc(q.a)}</p><p>${esc(q.why)}</p>${src(q)}</div>`; }).join('') : '');
-    $('new').onclick = () => { S.test = null; save(); test(); scrollTo(0, 0); };
-    if ($('gomiss')) $('gomiss').onclick = () => { start('review'); scrollTo(0, 0); };
-    scrollTo(0, 0);
+    $('new').onclick = () => { S.test = null; save(); test(); scrollTo({ top: 0, behavior: 'instant' }); };
+    if ($('gomiss')) $('gomiss').onclick = () => { start('review'); scrollTo({ top: 0, behavior: 'instant' }); };
+    scrollTo({ top: 0, behavior: 'instant' });
   }
 
   $('reset').onclick = () => { if (confirm('Clear all progress and scores on this device?')) { S = { k: {}, scores: [], test: null }; save(); } };
 
   function route() {
     const h = ['study', 'cards', 'test', 'day'].includes(location.hash.slice(1)) ? location.hash.slice(1) : 'study';
+    document.body.dataset.tab = h;
     for (const s of document.querySelectorAll('main > section')) s.hidden = s.id !== h;
     for (const a of document.querySelectorAll('.tabs a')) a.hash === '#' + h ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current');
     if (h === 'cards') { decks(); deal(); }
     if (h === 'test') test();
-    scrollTo(0, 0);
+    scrollTo({ top: 0, behavior: 'instant' });
   }
   addEventListener('hashchange', route);
   stats(); route();
