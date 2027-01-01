@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#111214">
+<title>California M1 motorcycle test: study guide and practice</title>
+<meta name="description" content="Short study guide, flashcards and 25-question practice tests for the California motorcycle knowledge test. Unofficial.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23111214'/%3E%3Ctext x='16' y='22' font-family='Arial' font-weight='900' font-size='15' fill='%23f6b912' text-anchor='middle'%3EM1%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>California M1 motorcycle test</h1>
+    <p id="stats" aria-live="polite"></p>
+    <div class="bar" aria-hidden="true"><i id="bar"></i></div>
+  </div>
+</header>
+<nav aria-label="Sections"><div class="wrap tabs">
+  <a href="#study">Study</a><a href="#cards">Flashcards</a><a href="#test">Practice test</a><a href="#day">Test day</a>
+</div></nav>
+<main class="wrap">
+<section id="study">
+  <h2>The short version</h2>
+  <p>Read this once, go through the flashcards, then take practice tests until you score 23 or better a few times in a row.</p>
+
+  <h3>Numbers to memorize</h3>
+  <dl class="nums">
+    <div><dt>2 sec</dt><dd>Normal following distance on a motorcycle</dd></div>
+    <div><dt>3+ sec</dt><dd>Following distance at night, in heavy traffic, on slick roads, or when you cannot see ahead</dd></div>
+    <div><dt>10–15 sec</dt><dd>How far ahead to look</dd></div>
+    <div><dt>¾</dt><dd>Share of stopping power from the front brake</dd></div>
+    <div><dt>100 ft</dt><dd>Signal during the last 100 feet before a turn</dd></div>
+    <div><dt>5 sec</dt><dd>Signal this long before a highway lane change</dd></div>
+    <div><dt>45–90°</dt><dd>Parking angle, with a wheel or fender touching the curb</dd></div>
+    <div><dt>45°</dt><dd>Smallest angle for crossing tracks that run alongside you</dd></div>
+    <div><dt>90°</dt><dd>Best angle for riding over an object</dd></div>
+    <div><dt>55 mph</dt><dd>Limit when towing a trailer</dd></div>
+    <div><dt>0.08%</dt><dd>Illegal blood alcohol level at 21 and over. Under 21, it is 0.01%</dd></div>
+    <div><dt>10 days</dt><dd>To report a collision to DMV if anyone is hurt or damage is over $1,000</dd></div>
+  </dl>
+
+  <h3>Questions that trip people up</h3>
+  <ul>
+    <li><b>Best lane position:</b> there isn’t one. It depends on traffic. The center is usually best with cars on both sides.</li>
+    <li><b>Tailgater:</b> let them pass. Do not speed up.</li>
+    <li><b>Lane next to parked cars:</b> ride in the left part.</li>
+    <li><b>Front brake:</b> use it on every stop, including on slick roads. Squeeze, never grab.</li>
+    <li><b>Front wheel locks:</b> let go, then squeeze again. <b>Rear wheel locks</b> while you are straight on good pavement: you can keep it locked until you stop.</li>
+    <li><b>Swerving:</b> never brake during a swerve. Brake before or after.</li>
+    <li><b>Wobble:</b> hold firmly and ease off the throttle. No brakes, no speeding up.</li>
+    <li><b>Metal bridge grating:</b> relax, hold your speed, go straight.</li>
+    <li><b>Passenger at a stop:</b> feet stay on the footrests.</li>
+    <li><b>Group riding:</b> staggered on straight roads, single file in curves. Never side by side.</li>
+    <li><b>Eye contact:</b> does not mean the driver sees you.</li>
+  </ul>
+
+  <h3>By topic</h3>
+  <p>Open a topic to read every fact in it. Each one links to its page in the DMV handbook.</p>
+  <div id="topics"></div>
+</section>
+
+<section id="cards" hidden>
+  <h2>Flashcards</h2>
+  <div class="row">
+    <label>Deck <select id="deck"></select></label>
+  </div>
+  <div id="cardbox"></div>
+</section>
+
+<section id="test" hidden>
+  <div id="testbox"></div>
+</section>
+
+<section id="day" hidden>
+  <h2>Test day</h2>
+  <h3>Bring</h3>
+  <ul>
+    <li>Your current driver’s license.</li>
+    <li>Your completed <a href="https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/motorcycle-licenses/">driver’s license application</a>.</li>
+    <li>Your DL 389 course certificate, if you have one. DMV may skip the riding test if you turn it in within 12 months of its issue date.</li>
+    <li>Glasses or contacts. There is a vision exam.</li>
+    <li>A way to pay the fee.</li>
+  </ul>
+  <h3>Know before you go</h3>
+  <ul>
+    <li>You need 80% to pass. DMV does not publish the number of questions. Many people report 25, so the practice test uses 25.</li>
+    <li>You get three tries per application.</li>
+    <li>DMV will not start a test within 30 minutes of closing. Go early.</li>
+    <li>The handbook says M1 applicants must pass the regular driver’s test as well as the motorcycle test. If you already have a license, ask DMV whether you need both. The road rules deck covers that test.</li>
+    <li>No phones or notes during the test. Using one is an automatic fail.</li>
+    <li>A permit does not allow passengers, freeways or night riding.</li>
+  </ul>
+  <h3>Official DMV sources</h3>
+  <ul>
+    <li><a href="https://www.dmv.ca.gov/portal/driver-education-and-safety/educational-materials/sample-driver-license-dl-knowledge-tests/sample-motorcycle-drivers-written-test-1/">DMV motorcycle sample test 1</a></li>
+    <li><a href="https://www.dmv.ca.gov/portal/driver-education-and-safety/educational-materials/sample-driver-license-dl-knowledge-tests/sample-motorcycle-drivers-written-test-2/">DMV motorcycle sample test 2</a></li>
+    <li><a href="https://www.dmv.ca.gov/portal/file/motorcycle-driver-handbook-pdf/">Motorcycle Handbook (PDF)</a></li>
+    <li><a href="https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/">California Driver’s Handbook</a></li>
+  </ul>
+  <h3>About these questions</h3>
+  <p>This is an unofficial guide. DMV does not publish its full question list, so these are original practice questions written from the two handbooks. The wording on your test will differ.</p>
+  <p><button class="plain" id="reset">Clear my progress</button></p>
+</section>
+</main>
+<script src="questions.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

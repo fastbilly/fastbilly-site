@@ -1,0 +1,53 @@
+:root{--ink:#17181a;--mut:#5b5d61;--line:#d6d4ce;--bg:#f3f2ef;--card:#fff;--red:#b9151c;--yel:#f6b912;--ok:#17693a;--okbg:#e4f2e8;--nobg:#fbe7e6}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.5 Barlow,system-ui,sans-serif;padding-bottom:4rem}
+.wrap{max-width:46rem;margin:0 auto;padding:0 1.125rem}
+header{background:#111214;color:#fff;padding:1.25rem 0 1rem}
+h1,h2,h3,dt,.score{font-family:"Barlow Condensed",Barlow,sans-serif;line-height:1.1;text-wrap:balance}
+h1{font-size:2rem;margin:0}
+h2{font-size:1.875rem;margin:1.75rem 0 .5rem}
+h3{font-size:1.375rem;margin:2rem 0 .625rem}
+p{margin:0 0 1rem}
+header p{color:#c9c9c9;margin:.375rem 0 .625rem;font-size:1rem}
+.bar{height:6px;background:#3a3b3f;border-radius:3px;overflow:hidden}.bar i{display:block;height:100%;width:0;background:var(--yel)}
+nav{position:sticky;top:0;z-index:2;background:#111214}
+.tabs{display:flex;justify-content:space-between;gap:.25rem}
+.tabs a{color:#d6d6d6;text-decoration:none;font-weight:600;font-size:1rem;padding:.75rem .125rem;border-bottom:3px solid transparent;white-space:nowrap}
+.tabs a[aria-current]{color:#fff;border-color:var(--yel)}
+@media(min-width:600px){.tabs{justify-content:flex-start;gap:1.75rem}h1{font-size:2.5rem}}
+a{color:var(--red)}
+:focus-visible{outline:3px solid var(--yel);outline-offset:2px;box-shadow:0 0 0 2px #111214}
+ul{margin:0 0 1rem;padding-left:1.25rem}li{margin:.5rem 0}
+.nums{margin:0;display:grid;grid-template-columns:1fr;border-top:1px solid var(--line)}
+.nums div{display:grid;grid-template-columns:6.5rem 1fr;gap:.75rem;align-items:center;padding:.625rem 0;border-bottom:1px solid var(--line)}
+@media(min-width:600px){.nums{grid-template-columns:1fr 1fr;column-gap:2rem}}
+dt{font-weight:700;font-size:1.5rem;font-variant-numeric:tabular-nums}dd{margin:0;line-height:1.35}
+details{border-top:1px solid var(--line)}details:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;padding:.875rem 0;font-weight:600;font-size:1.125rem}
+summary small,.src{font-weight:400;color:var(--mut);font-size:.9375rem}
+.fact{padding:.75rem 0;border-top:1px solid var(--line)}.fact p{margin:0 0 .25rem}.fact .a{font-weight:700}
+label{font-weight:600}
+select{font:inherit;font-weight:500;padding:.625rem;border:1px solid #8b8b88;border-radius:6px;background:#fff;color:var(--ink);width:100%;margin-top:.25rem;display:block}
+.row{margin:1rem 0}
+button{font:inherit;font-weight:700;padding:.8125rem 1.25rem;min-height:48px;border-radius:6px;border:1px solid var(--red);background:var(--red);color:#fff;cursor:pointer}
+button.plain{background:#fff;color:var(--ink);border-color:#8b8b88}
+.card{display:flex;flex-direction:column;justify-content:center;width:100%;min-height:19rem;padding:1.5rem;background:var(--card);border:1px solid var(--line);border-radius:10px;color:var(--ink);text-align:left;font-weight:400}
+.card .q{font-size:1.5rem;line-height:1.3;font-weight:600;text-wrap:balance}
+.card .hint{color:var(--mut);margin-top:1.25rem}
+.card.back .q{font-size:1.0625rem;font-weight:500;color:var(--mut);margin-bottom:.75rem}
+.card .ans{font-size:1.5rem;line-height:1.3;font-weight:700;margin-bottom:.75rem;text-wrap:balance}
+.btns{display:grid;grid-template-columns:1fr 1fr;gap:.75rem;margin-top:.875rem}
+.meta{display:flex;justify-content:space-between;color:var(--mut);margin:0 0 .5rem;font-variant-numeric:tabular-nums}
+.choices{display:grid;gap:.625rem;margin:1.125rem 0}
+.choices button{background:#fff;color:var(--ink);border-color:#8b8b88;text-align:left;font-weight:500;line-height:1.35}
+.choices button:disabled{opacity:1;cursor:default}
+.choices .right{background:var(--okbg);border-color:var(--ok);font-weight:700}
+.choices .wrong{background:var(--nobg);border-color:var(--red)}
+.tq{font-size:1.5rem;line-height:1.25;margin:.25rem 0 0;font-family:Barlow,sans-serif;font-weight:600;min-height:3.75rem}
+.why{margin:0 0 1rem}
+.score{font-size:4rem;font-weight:700;margin:1.5rem 0 .25rem}
+.opts{display:grid;gap:.75rem;margin:1rem 0 1.25rem}
+.check{display:flex;gap:.625rem;align-items:center;font-weight:500}.check input{width:1.375rem;height:1.375rem;accent-color:var(--red)}
+.stack{display:flex;flex-wrap:wrap;gap:.75rem;margin:1rem 0}
+@media(max-width:380px){.tabs a{font-size:.9375rem}}

@@ -28,6 +28,11 @@ Deploy that project to update the guide; no change is needed here.
 Served by the separate `gsx-8tt-guide` Vercel project through the rewrites in `vercel.json`.
 Unlisted and `noindex`.
 
+## M1 motorcycle test practice (`/m1-test/`)
+
+Static study guide, flashcards and practice tests. Questions are original, written from the DMV
+handbooks, and live in `m1-test/questions.js`. Progress stays in the browser. Unlisted and `noindex`.
+
 ## AI job-search demo (`/job-agent/`)
 
 Anonymous running tally of what an AI teammate does on a job search. `data.json` holds aggregate
